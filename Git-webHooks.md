@@ -1,8 +1,6 @@
-How to set up a webhook in GitHub
-Every GitHub repository has the option to post an HTTP request to a web server whenever an issue changes its state. These webhooks can be used to update the status of the corresponding crash group automatically.
-
 Basic Setup
 
+Source: https://support.hockeyapp.net/kb/third-party-bug-trackers-services-and-webhooks/how-to-set-up-a-webhook-in-github
 Follow these steps to set up the webhook:
 
 In HockeyApp:
@@ -19,3 +17,5 @@ Select "application/json" as the content type.
 Select "Let me select individual events" and check "Issues".
 Remain the "Active" checkbox checked.
 Click on "Add webhook" to save the webhook.
+Your configuration should look similar to this screenshot:
+GitHubWebhook.png
